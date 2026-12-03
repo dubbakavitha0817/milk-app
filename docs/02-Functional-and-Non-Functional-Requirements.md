@@ -194,6 +194,15 @@ separate trips for Morning and Evening sessions.
 **FR-TRIP-015:** The system shall maintain independent
 trip status and pickup progress for each session.
 
+**FR-TRIP-016:** The system shall support assigning
+the same driver and vehicle to Morning and Evening
+collection trips on the same collection date.
+
+**FR-TRIP-017:** The system shall maintain separate
+trip records, statuses, and pickup progress for
+Morning and Evening sessions, even when the driver
+and vehicle are the same.
+
 **Acceptance criteria:**
 - Only an authorized driver can start an assigned trip.
 - A trip cannot be started before it is assigned.
