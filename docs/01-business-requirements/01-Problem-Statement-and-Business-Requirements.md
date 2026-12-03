@@ -82,7 +82,7 @@ The primary objectives of the system are:
 7. Digitize milk collection records.
 8. Maintain historical trip and collection information.
 9. Reduce manual coordination between owners, drivers, and sellers.
-10. Provide a scalable foundation for supporting multiple vehicles, routes, and dairy operations.
+10. Provide a scalable foundation to support the family dairy's growing number of milk sellers, drivers, vehicles, routes, and daily collection trips.
 
 ## 4. Stakeholders and User Roles
 
