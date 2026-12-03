@@ -185,6 +185,15 @@ Each requirement has a unique identifier to support traceability between require
 
 **FR-TRIP-012:** The system shall prevent normal pickup operations after trip completion.
 
+**FR-TRIP-013:** The system shall support two daily
+collection sessions: Morning and Evening.
+
+**FR-TRIP-014:** The owner shall be able to schedule
+separate trips for Morning and Evening sessions.
+
+**FR-TRIP-015:** The system shall maintain independent
+trip status and pickup progress for each session.
+
 **Acceptance criteria:**
 - Only an authorized driver can start an assigned trip.
 - A trip cannot be started before it is assigned.
@@ -272,6 +281,15 @@ Each requirement has a unique identifier to support traceability between require
 **FR-COL-010:** The system shall prevent duplicate collection submissions.
 
 **FR-COL-011:** The system shall maintain audit information for collection corrections.
+
+**FR-COL-012:** Each milk collection record shall be
+associated with a collection session (Morning or Evening).
+
+**FR-COL-013:** The owner shall be able to view
+Morning and Evening collection reports separately.
+
+**FR-COL-014:** The system shall support seller-wise
+daily collection summaries combining both sessions.
 
 **Acceptance criteria:**
 - Collection quantity must be greater than zero.
